@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Data
+data/
+
+# Logs
+logs/
+*.log
+
+# Scala and dbt
+target/
+dbt_packages/
+profiles.yml
+
+# Tests
+.pytest_cache/
