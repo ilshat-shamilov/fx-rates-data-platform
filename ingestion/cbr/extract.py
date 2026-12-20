@@ -5,6 +5,8 @@ from datetime import date
 
 import requests
 
+from ingestion.cbr.storage import save_raw
+
 
 URL = "https://www.cbr.ru/scripts/XML_daily.asp"
 
@@ -72,3 +74,5 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     data = extract_rates(args.date)
+
+    file_path = save_raw(data, args.date)
