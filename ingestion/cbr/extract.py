@@ -75,4 +75,4 @@ if __name__ == "__main__":
 
     data = extract_rates(args.date)
 
-    file_path = save_raw(data, args.date)
+    file_path = save_raw(data, args.date, URL)
